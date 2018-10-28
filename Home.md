@@ -2,7 +2,7 @@
 [https://modao.cc/app/06f3052bf32aed1f05c7cbef7f3f8b06db0fa248](https://modao.cc/app/06f3052bf32aed1f05c7cbef7f3f8b06db0fa248)
 
 ### 2、设计图：
-=
+* 微信发
 
 ### 3、技术问题：
 * 小程序的登陆机制，我们要根据用户授权后的用户信息，有*自己的一套用户体系
